@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&family=Kalnia+Glaze:wght@100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Radio+Canada+Big:ital,wght@0,400..700;1,400..700&display=swap');
+
+h1{
+    font-family: "Radio Canada Big", sans-serif;
+    font-size: 50px;
+    text-align: center;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-gap: 10px;
+}
+.grid-item{
+    border: 1px solid black;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 10px 10px;
+}
+img{
+    width: 300px;
+}
+h2{
+    font-weight: bold;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px;
+    font-style: italic;
+}
+h2:hover{
+    color: darkgray;
+}
+p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+button{
+    background-color: burlywood;
+    padding: 10px 16px;
+    border-radius: 16px;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background-color: antiquewhite;
+}
+body{
+    background-image: url(https://i.pinimg.com/564x/5c/6f/02/5c6f02e97e660b94e9020b4660d9e958.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+section{
+    margin-bottom: 10px;
+}
+.grid-containerr{
+    display: flex;
+    justify-content: center;
+}
+.grid-itemm{
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 10px;
+}
+.teks-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+a{
+    cursor: pointer;
+}

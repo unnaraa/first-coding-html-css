@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Form</title>
+</head>
+<body>
+
+    <h1 style="background-color: blueviolet;">Form pendaftaran Les</h1>
+
+    <form action="#">
+        <!-- placeholder buat taroh teks di dlm input -->
+            <label>Nama Lengkap</label> 
+            <br>
+            <input type="text" name="Nama" placeholder="Masukkan nama anda">
+
+            <br><br>
+            <label>Tanggal Lahir</label> 
+            <br>
+            <input type="date" name="Tanggal_lahir" >
+
+            <br><br>
+            <label>Nomor Telepon</label> 
+            <br>
+            <input type="number" name="Nomor Telepon" >
+
+            <br><br>
+            <label>Email</label> 
+            <br>
+            <input type="email" name="Email" >
+
+            <br><br>
+            <label>Password</label> 
+            <br>
+            <input type="password" name="Password" >
+
+            <br><br>
+            <label>Jenis Kelamin</label>
+            <br>
+            <select name="Jenis Kelamin" >
+                <!-- pakai disable supaya opsi tdk bisa dipilih lagi -->
+                <option value="" disabled>Pilih jenis Kelamin</option>
+                <option value="Laki-laki">Laki-laki</option>
+                <option value="Perempuan">Perempuan</option>
+            </select>
+
+            <br><br>
+            <label>Jenis Les</label>
+            <br>
+            <input type="radio" name="Jenis les" value="renang" required>
+            <label>Renang</label>
+            <br>
+            <input type="radio" name="Jenis les" value="Bulu Tangkis"> 
+            <label>Bulu Tangkis</label>
+            <br>
+            <input type="radio" name="Jenis les" value="Memanah"> 
+            <label>Memanah</label>
+
+            <br><br>
+            <!-- tambahkan rows(lebar) cols(panjang) agar lebih besar+angka sesuai selera -->
+            <label>Alamat</label>
+            <!-- boleh masukkan teks terserah di konten text area, dan itu bisa dihapus org yg daftar -->
+            <textarea name="Alamat" rows="10"></textarea>
+
+            <br><br>
+            <button type="selesai">selesai</button>
+
+            <!-- untuk membuat form security (tdk akan terkirim kalau ada yang kosong) namanya required, tambahkan di input-->
+    </form>
+</body>
+</html>

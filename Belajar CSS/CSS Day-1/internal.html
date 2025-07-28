@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Interal</title>
+
+    <!-- font buat Dancing Script Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Great+Vibes&family=Jersey+15+Charted&family=Kaushan+Script&family=Pacifico&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    
+</head>
+
+<!-- bisa ambil linknya tanpa blok style nanti taruhnya dibawah style paling atas -->
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Great+Vibes&family=Jersey+15+Charted&family=Kaushan+Script&family=Mooli&family=Pacifico&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+
+<style>
+    body{
+        background-color: rgb(228, 184, 190);
+    }
+    h1{
+        color: crimson;
+    }
+    /* mau bedain text tambahkan class=(namain beda2) lalu di konten style panggil dengan titik,namanya,kurungkurawal  */
+    .nama1{
+        color: fuchsia;
+        text-shadow: 3px 2px 1px gray;
+    }
+    .nama2{
+        font-family: "Figtree", sans-serif;
+        color: honeydew;
+    }
+    /* untuk bedain text dengan menggunakan "id" maka panggil dengan "#" */
+    #nama3{
+        font-family: "Mooli", sans-serif;
+        color: darkred;
+    }
+
+    /* selector list u/ lebih ringkas(pisahin dengan koma) */ 
+    table, tr, th{
+        border: 1px solid black;
+    }
+</style>
+<body>
+    <h1>Belajar CSS Internal</h1>
+    
+    <h1 class="nama1">unaa</h1>
+    <h1 class="nama2">unara</h1>
+
+    <h1 id="nama3">Qawna</h1>
+
+    <table>
+        <tr>
+            <th>Nama</th>
+            <th>Tanggal</th>
+            <th>Umur</th>
+            <th>Ket</th>
+        </tr>
+    </table>
+</body>
+</html>
+<!-- text shadow ada 2 sampai 3 (1=2px(kanankiri) 2=2px(atasbawah) 3=warna)  -->

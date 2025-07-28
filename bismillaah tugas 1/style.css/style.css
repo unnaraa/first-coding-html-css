@@ -1,0 +1,33 @@
+body{
+    background-color: lightslategrey;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.container-img{
+    margin-top: 120px;
+    margin-bottom: 12px;
+}
+.container-img img{
+    width: 300px;
+}
+.container-text h1{
+    font-family: "Jersey 15 Charted", sans-serif;
+  font-weight: 500;
+  font-size: 40px;
+  font-style: normal;
+  margin-bottom: 3px;
+}
+.container-text h2{
+    font-family: "Raleway", sans-serif;
+    font-size: medium;
+    margin-bottom: 5px;
+}
+button{
+    font-family: "Raleway", sans-serif ;
+    color: black; 
+    background: transparent;
+    border: 1px solid rgb(80, 77, 95);
+    border-radius: 25px;
+    padding: 5px 20px;
+}

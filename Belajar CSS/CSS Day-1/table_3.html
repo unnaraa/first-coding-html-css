@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+</head>
+<style>
+    h1{
+        text-align: center;
+    }
+
+    table{
+        border-collapse: collapse;
+        /* buat ilangin garis yg buriq */
+        border: 1px solid black;
+        width: 80%;
+        /* pakai persen buat tidak semua halaman seperti 100% */
+        margin: auto;
+    }
+
+    th{
+        background-color: pink;
+        padding: 10px;
+        margin: auto;
+    }
+
+    .Total{
+        text-align: end;
+        padding-right: 10px;
+        /* pakai padding karena didalam box */
+}
+
+/* untuk berubah warna ketika disentuh, yang mau di kasih hover tinggal panggil tagnya+: */
+    tr:hover{
+        background-color: aquamarine;
+    }
+</style>
+<body>
+    <h1>Daftar Partisipasi</h1>
+    <h1>Tes CSS Internal</h1>
+
+    <table border="1">
+        <tr>
+            <th>No</th>
+            <th>Nama</th>
+            <th>Nilai</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Orang</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Manusia</td>
+            <td>12</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Someone</td>
+            <td>15</td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="Total">Total Nilai</td>
+            <td>37</td>
+        </tr>
+    </table>
+
+</body>
+</html>
